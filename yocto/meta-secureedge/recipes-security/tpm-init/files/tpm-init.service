@@ -1,0 +1,13 @@
+[Unit]
+Description=TPM2 measured-boot initialization
+DefaultDependencies=no
+After=local-fs.target
+Before=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/tpm-init.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

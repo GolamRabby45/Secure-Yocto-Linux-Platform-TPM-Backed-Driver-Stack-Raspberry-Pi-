@@ -1,0 +1,6 @@
+# Raspberry Pi config for secure edge platform
+arm_64bit=1
+enable_uart=1
+dtoverlay=i2c1,pins_2_3
+dtparam=spi=on
+dtoverlay=spi0-1cs
